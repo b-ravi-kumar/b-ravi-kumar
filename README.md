@@ -43,9 +43,9 @@ I build clean, responsive, offline-first web applications and focus on strong pr
 
 | Project | Description | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **HTML Mastery** | Offline-first interactive HTML learning PWA | 60 topics · 60 SVG diagrams · Live HTML/CSS sandbox · 86 quiz questions · Final Exam | [Live App](https://naidurathod098-2629.github.io/html-mastery/) · [Source](https://github.com/naidurathod098-2629/html-mastery) |
-| **CSS Mastery** | Offline-first interactive CSS learning PWA | 77 topics · 77 SVG diagrams · Live CSS sandbox · 92 quiz questions · Attached JSON auto-save | [Live App](https://naidurathod098-2629.github.io/css-mastery/) · [Source](https://github.com/naidurathod098-2629/css-mastery) |
-| **JavaScript Mastery** | Offline-first interactive JS learning PWA | 72 topics · 72 SVG diagrams · Isolated live JS console runner · 93 quiz questions · Final Exam | [Live App](https://naidurathod098-2629.github.io/js-mastery/) · [Source](https://github.com/naidurathod098-2629/js-mastery) |
+| **HTML Mastery** | Offline-first interactive HTML learning PWA | 60 topics · 60 SVG diagrams · Live HTML/CSS sandbox · 86 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/html-mastery/) · [Source](https://github.com/b-ravi-kumar/html-mastery) |
+| **CSS Mastery** | Offline-first interactive CSS learning PWA | 77 topics · 77 SVG diagrams · Live CSS sandbox · 92 quiz questions · Attached JSON auto-save | [Live App](https://b-ravi-kumar.github.io/css-mastery/) · [Source](https://github.com/b-ravi-kumar/css-mastery) |
+| **JavaScript Mastery** | Offline-first interactive JS learning PWA | 72 topics · 72 SVG diagrams · Isolated live JS console runner · 93 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/js-mastery/) · [Source](https://github.com/b-ravi-kumar/js-mastery) |
 
 All three apps feature:
 - 100% offline support via Service Workers and locally bundled assets
@@ -58,4 +58,4 @@ All three apps feature:
 
 If you're hiring **Software Development or Frontend Interns**, I'd love to connect and discuss how I can contribute.
 
-- **GitHub:** [github.com/naidurathod098-2629](https://github.com/naidurathod098-2629)
+- **GitHub:** [github.com/b-ravi-kumar](https://github.com/b-ravi-kumar)
