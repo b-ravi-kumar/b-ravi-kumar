@@ -14,7 +14,7 @@ I build clean, responsive, offline-first web applications and focus on strong pr
 
 - Pursuing a **Bachelor of Computer Applications (BCA)** with a focus on software development and frontend engineering.
 - Actively looking for **Software Developer / Web Development / Frontend Internships** (remote or India) where I can contribute to real products and learn from experienced teams.
-- Built and shipped an interactive **HTML, CSS, and JavaScript Mastery** suite of installable offline-first learning apps (PWAs) hosted on GitHub Pages.
+- Built and shipped an interactive **HTML, CSS, JavaScript, Operating Systems, and Java Mastery** suite of installable offline-first learning apps (PWAs) hosted on GitHub Pages.
 
 ---
 
@@ -46,8 +46,10 @@ I build clean, responsive, offline-first web applications and focus on strong pr
 | **HTML Mastery** | Offline-first interactive HTML learning PWA | 60 topics · 60 SVG diagrams · Live HTML/CSS sandbox · 86 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/html-mastery/) · [Source](https://github.com/b-ravi-kumar/html-mastery) |
 | **CSS Mastery** | Offline-first interactive CSS learning PWA | 77 topics · 77 SVG diagrams · Live CSS sandbox · 92 quiz questions · Attached JSON auto-save | [Live App](https://b-ravi-kumar.github.io/css-mastery/) · [Source](https://github.com/b-ravi-kumar/css-mastery) |
 | **JavaScript Mastery** | Offline-first interactive JS learning PWA | 72 topics · 72 SVG diagrams · Isolated live JS console runner · 93 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/js-mastery/) · [Source](https://github.com/b-ravi-kumar/js-mastery) |
+| **OS Mastery** | Offline-first interactive Operating Systems PWA | 61 topics · 61 SVG diagrams · 6 interactive OS simulators · 233 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/os-mastery/) · [Source](https://github.com/b-ravi-kumar/os-mastery) |
+| **Java Mastery** | Offline-first interactive Java & JVM learning PWA | 66 topics · 66 SVG diagrams · 6 interactive JVM simulators · 248 quiz questions · Final Exam | [Live App](https://b-ravi-kumar.github.io/java-mastery/) · [Source](https://github.com/b-ravi-kumar/java-mastery) |
 
-All three apps feature:
+All five apps feature:
 - 100% offline support via Service Workers and locally bundled assets
 - Light & dark theme support and responsive mobile-first design
 - Progress tracking with `localStorage` persistence and JSON backup/restore
